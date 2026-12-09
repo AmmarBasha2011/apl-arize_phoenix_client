@@ -1,20 +1,20 @@
 {
-  "name": "arize_phoenix_client",
-  "package": "arize-phoenix-client",
-  "version": "1.0.0",
-  "title": "مكتبة arize_phoenix_client — مكتبة phoenix للغة APL للغة APL",
-  "description": "مكتبة phoenix للغة APL. كلمات عربية للغة APL تلف حزمة phoenix.",
-  "entry": "arize_phoenix_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arize-phoenix-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arize_phoenix_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arize_phoenix_client"
+ "name": "arize_phoenix_client",
+ "package": "arize-phoenix-client",
+ "version": "1.0.0",
+ "title": "مكتبة arize_phoenix_client للغة APL",
+ "description": "مكتبة phoenix للغة APL. كلمات عربية للغة APL تلف حزمة phoenix.",
+ "entry": "arize_phoenix_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arize-phoenix-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arize_phoenix_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arize_phoenix_client"
 }
